@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SoftwareTestAutomationQA-C++/SoftwareTestAutomationQA-C++.vcxproj" Id="07077fa3-c815-438f-ae4f-0cec213e8f50" />
+</Solution>
