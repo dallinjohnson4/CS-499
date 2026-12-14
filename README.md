@@ -49,17 +49,17 @@ My recorded code review walks through the existing code in `SoftwareTestAutomati
 ### 1. Software Design and Engineering
 Translates a February 2026 Java CRM simulation (covering customer, appointment, and task records) into C++ with `.h` and `.cpp` separation, added code comments, and C++ unit tests to demonstrate cross-language fluency, test-driven quality assurance, and practical trade-offs between Java and C++.
 
-* **Before (Original Java Code):** [SoftwareTestAutomationQA-Before](SoftwareTestAutomationQA-Before)
-* **After (C++ Enhancement):** [SoftwareTestAutomationQA-Software-Design-and-Engineering](SoftwareTestAutomationQA-Software-Design-and-Engineering)
+* **Before (Original Java Code):** [SoftwareTestAutomationQA-Before](https://github.com/dallinjohnson4/CS-499/tree/main/SoftwareTestAutomationQA-Before)
+* **After (C++ Enhancement):** [SoftwareTestAutomationQA-Software-Design-and-Engineering](https://github.com/dallinjohnson4/CS-499/tree/main/SoftwareTestAutomationQA-Software-Design-and-Engineering)
 
 ### 2. Algorithms and Data Structures
 Refactors a February 2026 CS-320 Contact, Appointment, and Task manager by extracting shared logic into a `BaseService` helper class, expanding unit tests, keeping an O(1) `HashMap` alongside a `NavigableMap` red-black tree to improve chronological date-range queries from O(n) full-collection scans to O(log n + k) (where n is unique dates and k is matching appointments), and adding a custom `NameTrie` prefix tree to improve prefix lookups from O(n * k) to O(L + k) (where L is prefix length and k is matching contacts) while guarding shared name paths when contacts share identical first and last names.
 
-* **Before (Original Service and Lookup Code):** [SoftwareTestAutomationQA-Before](SoftwareTestAutomationQA-Before)
-* **After (Algorithms and Data Structures Enhancement):** [SoftwareTestAutomationQA-Algorithms-and-Data-Structure](SoftwareTestAutomationQA-Algorithms-and-Data-Structure)
+* **Before (Original Service and Lookup Code):** [SoftwareTestAutomationQA-Before](https://github.com/dallinjohnson4/CS-499/tree/main/SoftwareTestAutomationQA-Before)
+* **After (Algorithms and Data Structures Enhancement):** [SoftwareTestAutomationQA-Algorithms-and-Data-Structure](https://github.com/dallinjohnson4/CS-499/tree/main/SoftwareTestAutomationQA-Algorithms-and-Data-Structure)
 
 ### 3. Databases
 Evolves an April 2026 CS-360 Java/Android Studio weight-tracking application (featuring goal weight planning, daily logs, SMS goal notifications, and local SQLite storage) by engineering a decoupled Node.js and Express.js backend exposing CRUD endpoints verified in Postman and resolving build-caching and database-migration hurdles to establish a true client-server architecture.
 
-* **Before (Local SQLite Android App):** [Mobile-Architect_Programming-Before](Mobile-Architect_Programming-Before)
-* **After (Client-Server and Backend Enhancement):** [Mobile-Architect_Programming-Databases](Mobile-Architect_Programming-Databases)
+* **Before (Local SQLite Android App):** [Mobile-Architect_Programming-Before](https://github.com/dallinjohnson4/CS-499/tree/main/Mobile-Architect_Programming-Before)
+* **After (Client-Server and Backend Enhancement):** [Mobile-Architect_Programming-Databases](https://github.com/dallinjohnson4/CS-499/tree/main/Mobile-Architect_Programming-Databases)
