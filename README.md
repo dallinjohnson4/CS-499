@@ -1,3 +1,17 @@
+# Dallin Johnson | CS-499 Computer Science Capstone ePortfolio
+
+Welcome to my CS-499 Computer Science Capstone ePortfolio. This page organizes my professional self-assessment, code review video, and before-and-after artifact enhancements across software design and engineering, algorithms and data structures, and databases.
+
+## Quick Navigation
+* [Professional Self-Assessment](#professional-self-assessment)
+* [Code Review Video](#code-review-video)
+* [Artifact Enhancements (Before and After)](#artifact-enhancements-before-and-after)
+  * [1. Software Design and Engineering](#1-software-design-and-engineering)
+  * [2. Algorithms and Data Structures](#2-algorithms-and-data-structures)
+  * [3. Databases](#3-databases)
+
+---
+
 ## Professional Self-Assessment
 
 ### Program Growth, Employability, and Core Computer Science Competencies
@@ -20,19 +34,32 @@ Across my coursework and non-artifact program experiences, my growth spans five 
 **Security:** Coursework focused on software security and defensive programming reinforced validating inputs, protecting data integrity, and reducing vulnerabilities as part of sound system design rather than as an afterthought.
 
 
+---
 
-### How the ePortfolio Artifacts Fit Together
+## Code Review Video
 
-The enhancements that follow this self-assessment demonstrate my progression across **software design and engineering**, **algorithms and data structures**, and **databases and client-server architecture**:
+My recorded code review walks through the existing code in `SoftwareTestAutomationQA` and `Mobile-Architect_Programming` and explains my planned enhancements across Software Design and Engineering, Algorithms and Data Structures, and Databases.
 
-[**Software Design & Engineering Enhancement:**](SoftwareTestAutomationQA-Software-Design-and-Engineering/) Translates a February 2026 Java CRM simulation (covering customer, appointment, and task records) into C++ with `.h` and `.cpp` separation, added code comments, and C++ unit tests, demonstrating cross-language fluency, test-driven quality assurance, and practical trade-offs between Java and C++.
+* [**Code Review Link**](https://youtu.be/9zn62vC-LhU)
 
+---
 
-[**Algorithms & Data Structures Enhancement:**](SoftwareTestAutomationQA-Algorithms-and-Data-Structures/) Refactors a February 2026 CS-320 Contact, Appointment, and Task manager by extracting shared logic into a `BaseService` helper class, adding tests, keeping an $O(1)$ `HashMap` alongside a `NavigableMap` red-black tree to improve chronological date-range queries from $O(n)$ full-collection scans to $O(\log n + k)$ (where $n$ is unique dates and $k$ is matching appointments), and adding a custom `NameTrie` prefix tree to improve prefix lookups from $O(n \cdot k)$ to $O(L + k)$ (where $L$ is prefix length and $k$ is matching contacts) while safely handling contacts with identical first and last names.
+## Artifact Enhancements (Before and After)
 
+### 1. Software Design and Engineering
+Translates a February 2026 Java CRM simulation (covering customer, appointment, and task records) into C++ with `.h` and `.cpp` separation, added code comments, and C++ unit tests to demonstrate cross-language fluency, test-driven quality assurance, and practical trade-offs between Java and C++.
 
-[**Databases Enhancement:**](Mobile-Architect_Programming-Databases) Evolves an April 2026 CS-360 Java/Android Studio weight-tracking application (featuring goal weight planning, daily logs, SMS goal notifications, and local SQLite storage) by engineering a decoupled Node.js and Express.js backend exposing CRUD endpoints tested in Postman and resolving build-caching and database-migration hurdles to establish a true client-server architecture.
+* **Before (Original Java Code):** [SoftwareTestAutomationQA-Before](SoftwareTestAutomationQA-Before)
+* **After (C++ Enhancement):** [SoftwareTestAutomationQA-Software-Design-and-Engineering](SoftwareTestAutomationQA-Software-Design-and-Engineering)
 
+### 2. Algorithms and Data Structures
+Refactors a February 2026 CS-320 Contact, Appointment, and Task manager by extracting shared logic into a `BaseService` helper class, expanding unit tests, keeping an O(1) `HashMap` alongside a `NavigableMap` red-black tree to improve chronological date-range queries from O(n) full-collection scans to O(log n + k) (where n is unique dates and k is matching appointments), and adding a custom `NameTrie` prefix tree to improve prefix lookups from O(n * k) to O(L + k) (where L is prefix length and k is matching contacts) while guarding shared name paths when contacts share identical first and last names.
 
+* **Before (Original Service and Lookup Code):** [SoftwareTestAutomationQA-Before](SoftwareTestAutomationQA-Before)
+* **After (Algorithms and Data Structures Enhancement):** [SoftwareTestAutomationQA-Algorithms-and-Data-Structure](SoftwareTestAutomationQA-Algorithms-and-Data-Structure)
 
-Together, these three enhancements show how I audit existing code, apply algorithmic and architectural improvements with measurable impact, verify behavior through testing, and reflect candidly on engineering trade-offs.
+### 3. Databases
+Evolves an April 2026 CS-360 Java/Android Studio weight-tracking application (featuring goal weight planning, daily logs, SMS goal notifications, and local SQLite storage) by engineering a decoupled Node.js and Express.js backend exposing CRUD endpoints verified in Postman and resolving build-caching and database-migration hurdles to establish a true client-server architecture.
+
+* **Before (Local SQLite Android App):** [Mobile-Architect_Programming-Before](Mobile-Architect_Programming-Before)
+* **After (Client-Server and Backend Enhancement):** [Mobile-Architect_Programming-Databases](Mobile-Architect_Programming-Databases)
