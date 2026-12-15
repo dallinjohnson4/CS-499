@@ -20,10 +20,28 @@ Completing my Computer Science coursework and assembling this ePortfolio in CS-4
 
 Across my coursework and non-artifact program experiences, my growth spans five foundational areas:
 
-**Collaborating in a team environment:** Working through collaborative coursework and team-oriented engineering assignments helped me coordinate shared goals, structure code clearly for others to read, and integrate feedback into iterative deliverables.
+**Collaborating in a team environment:** Working through collaborative coursework and team-oriented engineering assignments helped me coordinate shared goals, structure code clearly for others to read, and integrate feedback into iterative deliverables. I focused on making code and expected behaviors clear and verifiable for teammates, reviewers, and end users. Rather than leaving assumptions implicit across classes or layers, I structured shared service and validation logic alongside clean interfaces and repeatable unit tests so anyone reading or extending the codebase can understand how components interact. Explicit Callbacks In the mobile application, WeightAdapter decouples row-level delete actions from the hosting activity or view layer through a dedicated callback interface and a bounds check, while MainActivity2 communicates system feedback and state changes back to the user via Toast messages, AlertDialog prompts, and server refreshes:
+```
+public interface OnDeleteClickListener {
+    void onDeleteClick(int logId, int position);
+}
+```
 
-**Communicating with stakeholders:** Writing technical reflections, design rationales, and project documentation trained me to explain engineering choices and trade-offs clearly to both technical collaborators and non-technical stakeholders.
-
+**Communicating with stakeholders:** Writing technical reflections, design rationales, and project documentation trained me to explain engineering choices and trade-offs clearly to both technical collaborators and non-technical stakeholders. This was simulated in every course by presenting us with stakeholder conversations that we would then need to interpret and fulfill accordingly. The Mobile application app was one of these courses, as they presented us with the needs of an individual, and asked us to fulfill those needs as we interpreted them. The layout below was built specifically for an individual that was looking to track their weight. This gave me experience speaking with users that are not as familiar with programming.
+```
+-------------------------------------
+|             textView              |  <- Goal display (top)
+|                                   |
+|            goalWeight             |  <- Set Goal Weight button
+|                                   |
+|  [editTextText]        [button]   |  <- Weight input + Weigh-in button
+|  -------------------------------  |
+|  |                             |  |
+|  |       dynamic (GridView)    |  |  <- Weight log list (bottom)
+|  |                             |  |
+|  -------------------------------  |
++-----------------------------------+
+```
 
 **Data structures and algorithms:** Studying complexity and algorithmic design in my coursework gave me the analytical foundation needed to identify query bottlenecks, choose appropriate structures, and handle edge cases reliably.
 
@@ -31,7 +49,14 @@ Across my coursework and non-artifact program experiences, my growth spans five 
 **Software engineering and database:** Coursework in software engineering and data systems taught me to structure maintainable modules, separate concerns cleanly, and design reliable persistence layers across application components.
 
 
-**Security:** Coursework focused on software security and defensive programming reinforced validating inputs, protecting data integrity, and reducing vulnerabilities as part of sound system design rather than as an afterthought.
+**Security:** Coursework focused on software security and defensive programming reinforced validating inputs, protecting data integrity, and reducing vulnerabilities as part of sound system design rather than as an afterthought. I centralized input checks so domain models and setters enforce consistent rules in one place rather than duplicating validation logic:   
+```
+public static void verifyPhone(String phone) {
+    if (phone == null || !PHONE_PATTERN.matcher(phone).matches()) {
+        throw new IllegalArgumentException("Phone number must be exactly 10 digits");
+    }
+}
+```
 
 
 ---
